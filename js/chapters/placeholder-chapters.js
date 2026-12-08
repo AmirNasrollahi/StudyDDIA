@@ -6,17 +6,6 @@
 //   ۲) آبجکت placeholder همین فصل را از این فایل حذف کنید
 // ============================================================
 CHAPTERS.push(
-  // ───── Chapter 3 (placeholder) ─────
-  {
-    id: 3,
-    title: 'Data Models and Query Languages',
-    badge: 'فصل سوم',
-    quote: null,
-    quoteAuthor: null,
-    topics: [],
-    questions: [],
-    interview: []
-  },
   // ───── Chapter 5 (placeholder) ─────
   {
     id: 5,
