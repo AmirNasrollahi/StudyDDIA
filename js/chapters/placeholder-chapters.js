@@ -17,17 +17,6 @@ CHAPTERS.push(
     questions: [],
     interview: []
   },
-  // ───── Chapter 4 (placeholder) ─────
-  {
-    id: 4,
-    title: 'Storage and Retrieval',
-    badge: 'فصل چهارم',
-    quote: null,
-    quoteAuthor: null,
-    topics: [],
-    questions: [],
-    interview: []
-  },
   // ───── Chapter 5 (placeholder) ─────
   {
     id: 5,
